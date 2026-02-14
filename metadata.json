@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Workforce Pro Manager",
+  "description": "A high-performance workforce management dashboard featuring a worker database, real-time check-in/out system (Pointage), and automated salary calculations with persistent storage.",
+  "requestFramePermissions": []
+}
